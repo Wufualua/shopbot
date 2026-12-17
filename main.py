@@ -8,7 +8,7 @@ from aiogram.fsm.context import FSMContext
 from aiogram.fsm.state import State, StatesGroup
 from aiogram.fsm.storage.memory import MemoryStorage
 
-BOT_TOKEN = os.environ["BOT_TOKEN"]
+BOT_TOKEN = "8951140524:AAH_L5VEw2wtz7072bnRITusD3FQIobkf0o"
 ADMIN_ID = 5111257429
 
 # Если Telegram не доступен без VPN, раскомментируй три строки ниже
